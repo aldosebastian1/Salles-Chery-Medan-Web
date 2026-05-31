@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Detail TIGGO 8 CSH - Chery</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style data-purpose="custom-fonts">
+        @import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-space { font-family: 'Space Grotesk', sans-serif; }
+        
+        /* Hide default details marker in WebKit */
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#1a4dd8' },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                        space: ['Space Grotesk', 'sans-serif'],
+                        epilogue: ['Epilogue', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <img alt="Chery Logo" class="h-14 w-auto object-contain" src="/logo.svg" />
+                </div>
+                <nav class="hidden md:flex space-x-10">
+                    <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2" href="home.html">Beranda</a>
+                    <a class="font-inter text-[15.5px] font-semibold text-primary uppercase tracking-wider underline decoration-1 underline-offset-4 decoration-primary py-2" href="katalog.html">Katalog</a>
+                    <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2" href="kontak.html">Test Drive</a>
+                </nav>
+                <div class="hidden md:flex items-center">
+                    <a class="font-inter bg-primary text-white px-6 py-2.5 text-[15px] font-semibold uppercase tracking-wider hover:bg-blue-800 transition-colors duration-300" href="kontak.html">
+                        Hubungi WA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 pt-8 pb-12 md:pt-12 md:pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+            
+            <!-- Left Column: Image Gallery -->
+            <div class="flex flex-col space-y-4 sticky top-28">
+                <!-- Main Image -->
+                <div class="w-full bg-gray-50 rounded-lg overflow-hidden aspect-[4/3] relative">
+                    <img src="/card 1.png" alt="Tiggo 8 CSH" class="absolute inset-0 w-full h-full object-cover scale-110 translate-x-[2%]">
+                </div>
+                <!-- Thumbnails -->
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="aspect-[4/3] bg-white rounded-lg overflow-hidden border-2 border-primary cursor-pointer relative">
+                        <img src="/card 1.png" alt="Thumb 1" class="absolute inset-0 w-full h-full object-cover scale-110 translate-x-[2%]">
+                    </div>
+                    <div class="aspect-[4/3] bg-white rounded-lg overflow-hidden border-2 border-transparent cursor-pointer hover:border-gray-200 transition-colors relative">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Thumb 2" class="absolute inset-0 w-full h-full object-cover scale-110 translate-x-[2%]">
+                    </div>
+                    <div class="aspect-[4/3] bg-white rounded-lg overflow-hidden border-2 border-transparent cursor-pointer relative group">
+                        <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Thumb 3" class="absolute inset-0 w-full h-full object-cover grayscale opacity-60 scale-110 translate-x-[2%]">
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/50 transition-colors">
+                            <span class="text-white font-inter font-bold tracking-wider text-sm">+5 FOTO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Product Details -->
+            <div class="flex flex-col">
+                <!-- Title & Description -->
+                <h1 class="font-space text-4xl sm:text-5xl md:text-5xl lg:text-6xl text-gray-900 font-bold uppercase tracking-[0.15em] mb-6 leading-none">
+                    TIGGO 8 CSH
+                </h1>
+                <p class="font-poppins text-gray-600 leading-relaxed mb-8 text-base">
+                    SUV premium yang dirancang untuk memadukan performa buas dengan efisiensi cerdas. Dilengkapi material kabin kelas satu dan teknologi ADAS tingkat lanjut untuk keamanan keluarga Anda.
+                </p>
+
+                <!-- Price -->
+                <div class="mb-10">
+                    <p class="font-inter text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">HARGA OTR MULAI</p>
+                    <div class="flex items-baseline gap-2">
+                        <span class="font-inter text-2xl sm:text-3xl font-bold text-primary">Rp 369.000.000 Jt</span>
+                        <span class="font-poppins text-gray-600 text-sm font-medium">/ OTR Medan</span>
+                    </div>
+                </div>
+
+                <!-- Colors -->
+                <div class="mb-10 border-t border-gray-100 pt-8">
+                    <p class="font-inter text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-4">EXTERIOR COLORS</p>
+                    <div class="flex items-center gap-6">
+                        <div class="flex gap-3">
+                            <!-- White (Active) -->
+                            <button class="w-8 h-8 rounded-full bg-white border border-gray-300 ring-2 ring-offset-2 ring-primary cursor-pointer focus:outline-none"></button>
+                            <!-- Black -->
+                            <button class="w-8 h-8 rounded-full bg-black border border-black cursor-pointer hover:ring-2 hover:ring-offset-2 hover:ring-gray-300 transition-all focus:outline-none"></button>
+                            <!-- Gray -->
+                            <button class="w-8 h-8 rounded-full bg-gray-500 border border-gray-500 cursor-pointer hover:ring-2 hover:ring-offset-2 hover:ring-gray-300 transition-all focus:outline-none"></button>
+                            <!-- Blue -->
+                            <button class="w-8 h-8 rounded-full bg-blue-800 border border-blue-800 cursor-pointer hover:ring-2 hover:ring-offset-2 hover:ring-gray-300 transition-all focus:outline-none"></button>
+                        </div>
+                        <span class="font-poppins text-[13px] font-semibold text-gray-900 border-l border-gray-200 pl-6 py-1">Pearl White</span>
+                    </div>
+                </div>
+
+                <!-- Specifications Grid -->
+                <div class="mb-10 border-t border-gray-100 pt-8">
+                    <p class="font-inter text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-6">SPECIFICATIONS</p>
+                    <div class="grid grid-cols-2 gap-y-6 gap-x-8">
+                        <div>
+                            <p class="font-inter text-[12px] font-medium text-gray-500 mb-1">Mesin</p>
+                            <p class="font-inter font-semibold text-gray-900 text-[14px]">2.0L TGDI</p>
+                        </div>
+                        <div>
+                            <p class="font-inter text-[12px] font-medium text-gray-500 mb-1">Tenaga</p>
+                            <p class="font-inter font-semibold text-gray-900 text-[14px]">250 HP / 390 Nm</p>
+                        </div>
+                        <div>
+                            <p class="font-inter text-[12px] font-medium text-gray-500 mb-1">Transmisi</p>
+                            <p class="font-inter font-semibold text-gray-900 text-[14px]">7-Speed DCT AWD</p>
+                        </div>
+                        <div>
+                            <p class="font-inter text-[12px] font-medium text-gray-500 mb-1">Keselamatan</p>
+                            <p class="font-inter font-semibold text-gray-900 text-[14px]">Level 2.5 ADAS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="mb-12 border-t border-gray-100 pt-8">
+                    <div class="flex flex-col sm:flex-row gap-4 mb-4">
+                        <a href="kontak.html" class="flex-1 font-inter border border-gray-200 bg-white text-gray-900 py-4 text-xs font-bold uppercase tracking-widest text-center hover:bg-gray-50 transition-colors">
+                            TEST DRIVE SEKARANG
+                        </a>
+                        <a href="kontak.html" class="flex-1 font-inter bg-primary text-white py-4 text-xs font-bold uppercase tracking-widest text-center hover:bg-blue-800 transition-colors">
+                            PESAN SEKARANG
+                        </a>
+                    </div>
+                    <p class="font-inter text-[9px] font-medium text-center text-gray-400 uppercase tracking-widest">
+                        A PERSONAL SALES EXECUTIVE WILL CONTACT YOU SHORTLY
+                    </p>
+                </div>
+
+                <!-- Accordions -->
+                <div class="border-t border-gray-100 pt-8">
+                    <p class="font-inter text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-4">DETAIL TECHNICAL SPECIFICATIONS</p>
+                    
+                    <div class="space-y-3">
+                        <details class="group">
+                            <summary class="flex justify-between items-center font-inter font-semibold text-gray-900 cursor-pointer list-none py-4 px-5 bg-gray-50 rounded-md hover:bg-gray-100 transition-colors">
+                                <span class="text-[13px]">Range & Battery</span>
+                                <span class="transition group-open:rotate-90 text-gray-400 group-hover:text-primary">
+                                    <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M9 18l6-6-6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="text-gray-600 font-poppins text-sm px-5 py-4 bg-gray-50/50 mt-1 rounded-md leading-relaxed border border-gray-50">
+                                Info spesifikasi baterai dan jangkauan tempuh kendaraan akan ditampilkan di sini sesuai standar pengukuran.
+                            </div>
+                        </details>
+
+                        <details class="group" open>
+                            <summary class="flex justify-between items-center font-inter font-semibold text-gray-900 cursor-pointer list-none py-4 px-5 bg-gray-50 rounded-md hover:bg-gray-100 transition-colors">
+                                <span class="text-[13px]">Performance</span>
+                                <span class="transition group-open:rotate-90 text-gray-400 group-hover:text-primary">
+                                    <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M9 18l6-6-6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="px-5 py-6 bg-gray-50/50 mt-1 rounded-md border border-gray-50">
+                                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+                                    <div>
+                                        <p class="font-inter text-[11px] font-medium text-gray-500 mb-1">0-60 mph</p>
+                                        <p class="font-inter font-semibold text-gray-900 text-[14px]">3.2s</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-inter text-[11px] font-medium text-gray-500 mb-1">Top Speed</p>
+                                        <p class="font-inter font-semibold text-gray-900 text-[14px]">155 mph</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-inter text-[11px] font-medium text-gray-500 mb-1">Power</p>
+                                        <p class="font-inter font-semibold text-gray-900 text-[14px]">680 hp</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details class="group">
+                            <summary class="flex justify-between items-center font-inter font-semibold text-gray-900 cursor-pointer list-none py-4 px-5 bg-gray-50 rounded-md hover:bg-gray-100 transition-colors">
+                                <span class="text-[13px]">Dimensions</span>
+                                <span class="transition group-open:rotate-90 text-gray-400 group-hover:text-primary">
+                                    <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M9 18l6-6-6-6"></path></svg>
+                                </span>
+                            </summary>
+                            <div class="text-gray-600 font-poppins text-sm px-5 py-4 bg-gray-50/50 mt-1 rounded-md leading-relaxed border border-gray-50">
+                                Dimensi P x L x T (mm): 4722 x 1860 x 1705. Jarak Sumbu Roda: 2710 mm. Kapasitas bagasi sangat lapang dan fleksibel.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-black/10 py-6">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row items-center space-y-6 md:space-y-0 w-full">
+                <!-- Logo Text -->
+                <div class="flex-1 flex justify-center md:justify-start">
+                    <div class="font-serif text-2xl text-gray-900 uppercase ">
+                        Chery
+                    </div>
+                </div>
+                <!-- Footer Links -->
+                <div class="shrink-0">
+                    <nav class="flex space-x-12">
+                        <a class="font-inter text-xs font-medium text-gray-500 hover:text-gray-900 uppercase tracking-widest transition-colors" href="#">Artikel</a>
+                        <a class="font-inter text-xs font-medium text-gray-500 hover:text-gray-900 uppercase tracking-widest transition-colors" href="kontak.html">Kontak</a>
+                    </nav>
+                </div>
+                <!-- Copyright -->
+                <div class="flex-1 flex justify-center md:justify-end">
+                    <div class="font-inter text-xs text-gray-400 font-medium">
+                        © 2026 Aldev Chery Medan. All rights reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

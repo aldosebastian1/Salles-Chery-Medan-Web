@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Katalog Kendaraan - Chery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style data-purpose="custom-fonts">
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1a4dd8',
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+            poppins: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-primary selection:text-white">
+  <!-- BEGIN: MainHeader -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex items-center">
+          <img alt="Chery Logo" class="h-14 w-auto object-contain" src="/logo.svg" />
+        </div>
+        <!-- Navigation Links -->
+        <nav class="hidden md:flex space-x-10">
+          <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2"
+            href="home.html">Beranda</a>
+          <a class="font-inter text-[15.5px] font-semibold text-primary uppercase tracking-wider underline decoration-1 underline-offset-4 decoration-primary py-2"
+            href="katalog.html">Katalog</a>
+          <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2"
+            href="kontak.html">Test Drive</a>
+        </nav>
+        <!-- CTA Button -->
+        <div class="hidden md:flex items-center">
+          <a class="font-inter bg-primary text-white px-6 py-2.5 text-[15px] font-semibold uppercase tracking-wider hover:bg-blue-800 transition-colors duration-300"
+            href="#">
+            Hubungi WA
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- END: MainHeader -->
+  <main>
+    <!-- BEGIN: Hero Section -->
+
+    <section class="py-24 text-center px-4 sm:px-6 pt-12">
+      <h1 class="font-serif font-normal text-4xl sm:text-6xl md:text-5xl text-gray-900 mb-6 uppercase tracking-wider">
+        KATALOG KENDARAAN
+      </h1>
+      <p class="font-poppins font-normal text-gray-600 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
+        Temukan inovasi, kenyamanan, dan performa luar biasa dalam setiap model Chery.
+        Dirancang untuk memenuhi standar kemewahan tertinggi.
+      </p>
+    </section>
+    <!-- END: Hero Section -->
+    <!-- BEGIN: Vehicle List Section -->
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 pb-32">
+      <!-- Filter Bar -->
+      <div class="flex flex-col sm:flex-row justify-between items-end border-b border-gray-200 pb-4 mb-10">
+        <h2 class="font-serif font-normal text-2xl md:text-2xl text-gray-900 uppercase tracking-widest mb-4 sm:mb-0">
+          DAFTAR KENDARAAN
+        </h2>
+        <div class="flex space-x-6 text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
+          <button
+            class="font-inter text-gray-800 border-b-2 border-transparent hover:text-gray-800 transition-colors uppercase">ALL</button>
+          <button class="font-inter hover:text-gray-800 transition-colors uppercase">HARGA TERTINGGI</button>
+          <button class="font-inter hover:text-gray-800 transition-colors uppercase">HARGA TERENDAH</button>
+        </div>
+      </div>
+      <!-- Vehicle Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Card 1 -->
+        <article
+          class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300 flex flex-col">
+          <div class="relative h-56 sm:h-64 bg-gray-100 overflow-hidden group">
+            <img alt="Omoda E5" class="w-full h-full object-cover scale-110"
+              src="card 1.png" />
+          </div>
+          <div class="p-6 sm:p-8 flex-grow flex flex-col">
+            <h3 class="font-space text-4xl sm:text-4xl font-bold text-gray-900 uppercase mb-4">OMODA E5</h3>
+            <p class="font-poppins font-normal text-gray-600 text-sm mb-4 leading-relaxed flex-grow">
+              Keseimbangan sempurna antara gaya urban dan utilitas keluarga.
+            </p>
+            <!-- Specs -->
+            <div class="flex items-center space-x-4 mb-4 text-xs font-medium text-gray-500">
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M19 11H5m14 0a2 2 0 012 2v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                1.5L Turbo
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                  <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+                CVT 9-Speed
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                5 Kursi
+              </div>
+            </div>
+            <!-- Price -->
+            <div class="mb-8">
+              <p class="font-inter text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">HARGA OTR MULAI</p>
+              <p class="text-2xl font-bold text-primary">Rp 369.000.000 Jt</p>
+            </div>
+            <!-- Actions -->
+            <div class="grid grid-cols-2 gap-3 mt-auto">
+              <a class="font-inter flex justify-center items-center py-3 px-4 border border-primary text-primary text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-50 transition-colors"
+                href="detail.html">
+                Lihat Detail
+              </a>
+              <a class="font-inter flex justify-center items-center py-3 px-4 bg-primary text-white text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-800 transition-colors"
+                href="#">
+                Hubungi WA
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article
+          class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300 flex flex-col">
+          <div class="relative h-56 sm:h-64 bg-gray-100 overflow-hidden group">
+            <img alt="Omoda E5" class="w-full h-full object-cover scale-110"
+              src="/card 1.png" />
+          </div>
+          <div class="p-6 sm:p-8 flex-grow flex flex-col">
+            <h3 class="font-space text-4xl sm:text-4xl font-bold text-gray-900 uppercase  mb-4">OMODA E5</h3>
+            <p class="font-poppins font-normal text-gray-600 text-sm mb-4 leading-relaxed flex-grow">
+              Keseimbangan sempurna antara gaya urban dan utilitas keluarga.
+            </p>
+            <div class="flex items-center space-x-4 mb-4 text-xs font-medium text-gray-500">
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path
+                    d="M19 11H5m14 0a2 2 0 012 2v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                1.5L Turbo
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                  <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+                CVT 9-Speed
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                5 Kursi
+              </div>
+            </div>
+            <div class="mb-8">
+              <p class="font-inter text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1">HARGA OTR MULAI</p>
+              <p class="text-2xl font-bold text-primary">Rp 369.000.000 Jt</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mt-auto">
+              <a class="font-inter flex justify-center items-center py-3 px-4 border border-primary text-primary text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-50 transition-colors"
+                href="#">
+                Lihat Detail
+              </a>
+              <a class="font-inter flex justify-center items-center py-3 px-4 bg-primary text-white text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-800 transition-colors"
+                href="#">
+                Hubungi WA
+              </a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article
+          class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-[0_4px_24px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300 flex flex-col">
+          <div class="relative h-56 sm:h-64 bg-gray-100 overflow-hidden group">
+            <img alt="Omoda E5" class="w-full h-full object-cover scale-110"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG0tCBVTXDiU7LrmDb4Kti1rc1HoDQ60FEKtRBOZm7z9qXekRlJMmhxVWTp0uwbKet_u-ZCEmw0BvnaRuSYQQfKaCBwpcfMbja6hCI3pD4vs_MCiksTKcSo94VVESUN8mC0WiprdWZSdhGQaoV1F5sKhJiuju82wYL7dDL9Vv8yL2zJqiEMe4TtCZT6iR1jvVsWt9ZfTFZTTDmMwNCOS0XvZPZw3vw6uwlV2YSodiweeez-lzApyPUIBIiwxBw661cadxi5GFuDHe0" />
+          </div>
+          <div class="p-6 sm:p-8 flex-grow flex flex-col">
+            <h3 class="font-space text-4xl sm:text-4xl font-bold text-gray-900 uppercase mb-4">OMODA E5</h3>
+            <p class="font-poppins font-normal text-gray-600 text-sm mb-4 leading-relaxed flex-grow">
+              Keseimbangan sempurna antara gaya urban dan utilitas keluarga.
+            </p>
+            <div class="flex items-center space-x-4 mb-4 text-xs font-medium text-gray-500">
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path
+                    d="M19 11H5m14 0a2 2 0 012 2v1a2 2 0 01-2 2H5a2 2 0 01-2-2v-1a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                1.5L Turbo
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                    stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                  <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"
+                    stroke-width="2"></path>
+                </svg>
+                CVT 9-Speed
+              </div>
+              <div class="flex items-center">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                  <path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round"
+                    stroke-linejoin="round" stroke-width="2"></path>
+                </svg>
+                5 Kursi
+              </div>
+            </div>
+            <div class="mb-8">
+              <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-0.5">Harga OTR Mulai</p>
+              <p class="text-2xl font-bold text-primary">Rp 369.000.000 Jt</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mt-auto">
+              <a class="font-inter flex justify-center items-center py-3 px-4 border border-primary text-primary text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-50 transition-colors"
+                href="#">
+                Lihat Detail
+              </a>
+              <a class="font-inter flex justify-center items-center py-3 px-4 bg-primary text-white text-xs font-bold uppercase tracking-wider rounded-sm hover:bg-blue-800 transition-colors"
+                href="#">
+                Hubungi WA
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- END: Vehicle List Section -->
+  </main>
+  <!-- BEGIN: MainFooter -->
+  <footer class="border-t border-black/10 bg-white">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 py-6">
+      <div class="flex flex-col md:flex-row items-center space-y-6 md:space-y-0 w-full">
+        <!-- Logo Text -->
+        <div class="flex-1 flex justify-center md:justify-start">
+          <div class="font-serif text-2xl text-gray-900 uppercase ">
+            Chery
+          </div>
+        </div>
+        <!-- Footer Links -->
+        <div class="shrink-0">
+          <nav class="flex space-x-12">
+            <a class="font-inter text-xs font-medium text-gray-500 hover:text-gray-900 uppercase tracking-widest transition-colors"
+              href="artikel.html">Artikel</a>
+            <a class="font-inter text-xs font-medium text-gray-500 hover:text-gray-900 uppercase tracking-widest transition-colors"
+              href="#">Kontak</a>
+          </nav>
+        </div>
+        <!-- Copyright -->
+        <div class="flex-1 flex justify-center md:justify-end">
+          <div class="font-inter text-xs text-gray-400 font-medium">
+            © 2026 Aldev Chery Medan. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- END: MainFooter -->
+</body>
+
+</html>

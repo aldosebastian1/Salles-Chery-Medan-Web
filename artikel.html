@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Jurnal Otomotif - Chery</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style data-purpose="custom-fonts">
+        @import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@400;600&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-space { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#1a4dd8' },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                        space: ['Space Grotesk', 'sans-serif'],
+                        epilogue: ['Epilogue', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <img alt="Chery Logo" class="h-14 w-auto object-contain" src="/logo.svg" />
+                </div>
+                <nav class="hidden md:flex space-x-10">
+                    <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2" href="home.html">Beranda</a>
+                    <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2" href="katalog.html">Katalog</a>
+                    <a class="font-inter text-[15px] font-semibold text-gray-700 hover:text-primary uppercase tracking-wider transition-colors duration-200 py-2" href="kontak.html">Test Drive</a>
+                </nav>
+                <div class="hidden md:flex items-center">
+                    <a class="font-inter bg-primary text-white px-6 py-2.5 text-[15px] font-semibold uppercase tracking-wider hover:bg-blue-800 transition-colors duration-300" href="kontak.html">
+                        Hubungi WA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Title -->
+    <section class="max-w-[800px] mx-auto px-4 sm:px-6 py-16 md:py-24 text-center">
+        <h1 class="font-serif text-4xl md:text-5xl text-gray-900 mb-6 uppercase tracking-wider">
+            JURNAL OTOMOTIF
+        </h1>
+        <p class="font-poppins text-gray-600 text-sm md:text-base leading-relaxed">
+            Eksplorasi mendalam mengenai inovasi desain, teknik presisi, dan gaya hidup modern. Temukan perspektif baru di balik kemudi.
+        </p>
+    </section>
+
+    <!-- Articles List Section -->
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 pb-20">
+        
+        <!-- Filter Header -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end border-b border-gray-200 pb-4 mb-10 gap-4">
+            <h2 class="font-serif text-lg md:text-xl text-gray-900 uppercase tracking-widest">
+                DAFTAR ARTICLES
+            </h2>
+            <div class="flex flex-wrap gap-6 font-inter text-[10px] md:text-xs font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="#" class="text-gray-900 transition-colors">ALL</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">HOT NEWS</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">ENGINEERING</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">DESIGN</a>
+            </div>
+        </div>
+
+        <!-- Articles Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            
+            <!-- Card 1 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Evolusi Aerodinamika" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">24 Okt 2023 - Inovasi</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Evolusi Aerodinamika: Mendefinisikan Ulang Efisiensi
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Bagaimana desain minimalis pada eksterior tidak hanya menciptakan estetika yang memukau, tetapi juga...
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1502877338593-d3641b1d1203?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Desain Interior" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">18 Okt 2023 - Desain Interior</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Filosofi Kabin: Merancang Oasis Ketenangan
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Mengupas material premium dan arsitektur akustik yang mengubah ruang kemudi menjadi oasis ketenangan di...
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Masa Depan Presisi Elektrik" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">12 Okt 2023 - Elektrifikasi</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Masa Depan Presisi Elektrik
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Transisi menuju mobilitas tanpa emisi tidak mengorbankan performa. Temukan bagaimana teknologi baterai terbaru... memberikan torsi instan dengan
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1518987048-93e29699e79a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Seni Pengereman Presisi" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">05 Okt 2023 - Performa</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Seni Pengereman Presisi
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Detail teknis di balik sistem karbon-keramik yang memastikan kontrol absolut pada kecepatan tinggi, dibalut...
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Menaklukkan Alpine Pass" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">28 Sep 2023 - Gaya Hidup</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Menaklukkan Alpine Pass
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Sebuah perjalanan eksklusif melintasi rute pegunungan paling ikonik di Eropa, menguji batas dinamika berkendara grand tourer kami.
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="bg-white border border-gray-100 rounded-2xl overflow-hidden flex flex-col hover:shadow-[0_8px_30px_-4px_rgba(0,0,0,0.1)] transition-shadow duration-300">
+                <div class="h-56 bg-gray-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Evolusi Arsitektur" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-8 flex-grow flex flex-col">
+                    <p class="font-inter text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">20 Sep 2023 - Korporat</p>
+                    <h3 class="font-serif text-xl font-bold text-gray-900 mb-4 leading-snug">
+                        Arsitektur Butik Modern
+                    </h3>
+                    <p class="font-poppins text-gray-500 text-sm leading-relaxed mb-6 flex-grow line-clamp-3">
+                        Bagaimana arsitektur butik otomotif terbaru kami menggabungkan elemen glassmorphism dan minimalisme untuk...
+                    </p>
+                    <a href="#" class="font-inter text-primary text-sm font-semibold flex items-center gap-1 hover:text-blue-800 transition-colors">
+                        Baca Selengkapnya
+                        <svg class="w-4 h-4 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Load More Button -->
+        <div class="flex justify-center">
+            <button type="button" class="font-inter border border-primary text-primary px-8 py-3 text-xs font-semibold uppercase tracking-widest hover:bg-blue-50 transition-colors rounded-sm">
+                LIHAT LEBIH BANYAK
+            </button>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 pb-24">
+        <div class="bg-primary rounded-[2rem] px-8 py-14 md:px-16 md:py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="md:max-w-xl text-center md:text-left">
+                <h2 class="font-inter text-3xl md:text-4xl text-white font-medium mb-4 leading-tight tracking-wide">
+                    Siap merasakan presisi sebenarnya?
+                </h2>
+                <p class="font-poppins text-blue-100 text-sm md:text-base leading-relaxed">
+                    Jelajahi lini kendaraan terbaru kami atau jadwalkan sesi test drive eksklusif dengan konsultan spesialis kami.
+                </p>
+            </div>
+            <div class="shrink-0 mt-2 md:mt-0">
+                <a href="katalog.html" class="font-inter bg-white text-primary px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-gray-50 transition-colors rounded-sm shadow-sm inline-block">
+                    LIHAT KATALOG
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-black/10 py-6">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row items-center space-y-6 md:space-y-0 w-full">
+                <!-- Logo Text -->
+                <div class="flex-1 flex justify-center md:justify-start">
+                    <div class="font-serif text-2xl text-gray-900 uppercase ">
+                        Chery
+                    </div>
+                </div>
+                <!-- Footer Links -->
+                <div class="shrink-0">
+                    <nav class="flex space-x-12">
+                        <a class="font-inter text-xs font-semibold text-gray-900 underline decoration-1 underline-offset-4 decoration-gray-900 uppercase tracking-widest transition-colors" href="artikel.html">Artikel</a>
+                        <a class="font-inter text-xs font-medium text-gray-500 hover:text-gray-900 uppercase tracking-widest transition-colors" href="kontak.html">Kontak</a>
+                    </nav>
+                </div>
+                <!-- Copyright -->
+                <div class="flex-1 flex justify-center md:justify-end">
+                    <div class="font-inter text-xs text-gray-400 font-medium">
+                        © 2026 Aldev Chery Medan. All rights reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
